@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/1. Bank.Gateway/" />
+  <Folder Name="/src/2. Bank.Transaction/" />
+  <Folder Name="/src/3. Bank.Balance/" />
+  <Folder Name="/src/4. Bank.Transfer/" />
+  <Folder Name="/src/5. Bank.Notification/" />
+</Solution>
